@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | CS Student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+        integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <canvas id="canvas1"></canvas>
+    <nav class="navbar">
+        <div class="logo">Abdulaziz.</div>
+        <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Hello, I'm <span class="highlight">Abdulaziz Althubaiti</span></h1>
+            <p class="typing-text">I am a <span class="dynamic-role"></span></p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="#contact" class="btn secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glow-circle"></div>
+            <div class="ticker-container">
+                <div class="ticker-track">
+                    <div class="ticker-item"><i class="fab fa-java"></i> Java</div>
+                    <div class="ticker-item"><i class="fab fa-python"></i> Python</div>
+                    <div class="ticker-item"><i class="fab fa-js"></i> JavaScript</div>
+                    <div class="ticker-item"><i class="fas fa-database"></i> SQL</div>
+                    <div class="ticker-item"><i class="fab fa-php"></i> PHP</div>
+                    <div class="ticker-item"><i class="fab fa-html5"></i> HTML5</div>
+                    <div class="ticker-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                    <div class="ticker-item"><i class="fab fa-git-alt"></i> Git</div>
+                    <!-- Duplicate for seamless loop -->
+                    <div class="ticker-item"><i class="fab fa-java"></i> Java</div>
+                    <div class="ticker-item"><i class="fab fa-python"></i> Python</div>
+                    <div class="ticker-item"><i class="fab fa-js"></i> JavaScript</div>
+                    <div class="ticker-item"><i class="fas fa-database"></i> SQL</div>
+                    <div class="ticker-item"><i class="fab fa-php"></i> PHP</div>
+                    <div class="ticker-item"><i class="fab fa-html5"></i> HTML5</div>
+                    <div class="ticker-item"><i class="fab fa-css3-alt"></i> CSS3</div>
+                    <div class="ticker-item"><i class="fab fa-git-alt"></i> Git</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="bio">
+                    <p>Computer Science student at Umm Al-Qura University with a strong 
+                        interest in software development, networking, and IT support. 
+                        Focused on understanding how systems work end-to-end, from applications to infrastructure,
+                         and motivated to continuously expand technical knowledge through hands-on experience..</p>
+                </div>
+                <!-- Timeline -->
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">Cooperative Training</span>
+                        <div class="timeline-content">
+                            <h3>Technical Support</h3>
+                            <p>Saudi Red Crescent Authority - IT Dept</p>
+                            <p>Provided technical support and maintenance for IT systems and resolved hardware/software
+                                issues.</p>
+                        </div>
+                    </div>
+                    <!-- Education -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">Expected 2027</span>
+                        <div class="timeline-content">
+                            <h3>B.Sc. Computer Science</h3>
+                            <p>Umm Al-Qura University - Makkah</p>
+                            <p>Focusing on Software Development and Databases.</p>
+                        </div>
+                    </div>
+                    <!-- Experience -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <span class="timeline-date">2024 (Hajj Season)</span>
+                        <div class="timeline-content">
+                            <h3>Seasonal Worker</h3>
+                            <p>Ministry of Hajj</p>
+                            <p>Supported logistics and crowd management. Developed strong teamwork and communication
+                                skills under pressure.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="sec  tion-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="hard-skills">
+
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Java</p>
+                            <p>90%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="java"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>Web Dev (HTML/CSS/JS)</p>
+                            <p>85%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="web"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>SQL / MySQL</p>
+                            <p>80%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="sql"></span>
+                        </div>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="info">
+                            <p>PHP</p>
+                            <p>75%</p>
+                        </div>
+                        <div class="bar">
+                            <span class="php"></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="soft-skills">
+                    <h3>Soft Skills & Tools</h3>
+                    <div class="tags">
+                        <span class="tag">Teamwork</span>
+                        <span class="tag">Problem Solving</span>
+                        <span class="tag">Adaptability</span>
+                        <span class="tag">Time Management</span>
+                        <span class="tag">Communication</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certifications" class="section">
+        <div class="container">
+            <h2 class="section-title">Certifications</h2>
+            <div class="projects-grid"> <!-- Reusing grid layout for certs -->
+                <div class="project-card certification-card">
+                    <div class="card-content">
+                        <h3>SDAIA</h3>
+                        <p>Fundamentals of Artificial Intelligence (2025)</p>
+                    </div>
+                </div>
+                <div class="project-card certification-card">
+                    <div class="card-content">
+                        <h3>Tuwaiq Academy</h3>
+                        <p>Deep Learning using Keras (2025)</p>
+                    </div>
+                </div>
+                <div class="project-card certification-card">
+                    <div class="card-content">
+                        <h3>Satr Platform</h3>
+                        <p>Web Development Track (2025)</p>
+                    </div>
+                </div>
+                <div class="project-card certification-card">
+                    <div class="card-content">
+                        <h3>Satr Platform</h3>
+                        <p>Java Programming Track (2025)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card">
+                    <div class="card-image"><i class="fas fa-tshirt"></i></div>
+                    <div class="card-content">
+                        <h3>Online Laundry Service</h3>
+                        <p>Web-based laundry management system using Java, MySQL, and Bootstrap.</p>
+                        <div class="card-links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="project-card">
+                    <div class="card-image"><i class="fas fa-boxes"></i></div>
+                    <div class="card-content">
+                        <h3>Inventory Management</h3>
+                        <p>Designed system behavior and interactions using UML diagrams.</p>
+                        <div class="card-links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="project-card">
+                    <div class="card-image"><i class="fas fa-brain"></i></div>
+                    <div class="card-content">
+                        <h3>Deep Learning Project</h3>
+                        <p>Neural network for image classification built with Keras and TensorFlow.</p>
+                        <div class="card-links">
+                            <a href="#"><i class="fab fa-github"></i></a>
+                            <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="item">
+                        <i class="fas fa-phone"></i>
+                        <span>0550783444</span>
+                    </div>
+                    <div class="item">
+                        <i class="fas fa-envelope"></i>
+                        <span>llvipLL572@gmail.com</span>
+                    </div>
+                    <div class="item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Makkah, Saudi Arabia</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Portfolio. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
